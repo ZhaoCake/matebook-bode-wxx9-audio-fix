@@ -1,0 +1,10 @@
+# Downloaded firmware / driver packages (proprietary Intel binaries)
+firmware/dsp_basefw.bin
+firmware/*.cab
+firmware/*.zip
+firmware/*.bin
+firmware/*.exe
+
+# Local temp files
+*.tmp
+*.log
